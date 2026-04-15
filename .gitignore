@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Data (dev mode)
+dev-data/
+backend/dev-data/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Env
+.env
+.env.local
+
+# Design docs (not needed in production)
+ARCHITECTURE.md
+BACKEND_DESIGN.md
+FRONTEND_DESIGN.md
+UI_DESIGN_SPEC.md
+REVIEW_REPORT.md

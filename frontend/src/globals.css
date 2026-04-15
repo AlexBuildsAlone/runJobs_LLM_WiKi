@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  /* Background */
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --bg-tertiary: #f3f4f6;
+
+  /* Border */
+  --border-primary: #e5e7eb;
+  --border-secondary: #d1d5db;
+
+  /* Text */
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
+
+  /* Accent */
+  --accent: #3b82f6;
+  --accent-hover: #2563eb;
+  --accent-light: #dbeafe;
+
+  /* Graph node colors */
+  --node-entity: #3b82f6;
+  --node-concept: #10b981;
+  --node-source: #f59e0b;
+  --node-comparison: #8b5cf6;
+  --node-timeline: #6b7280;
+
+  /* Sidebar */
+  --sidebar-bg: #f3f4f6;
+  --sidebar-active: #e5e7eb;
+
+  /* Scrollbar */
+  --scrollbar-thumb: #d1d5db;
+  --scrollbar-track: transparent;
+}
+
+.dark {
+  --bg-primary: #0f0f14;
+  --bg-secondary: #1a1a24;
+  --bg-tertiary: #22222e;
+
+  --border-primary: #2a2a35;
+  --border-secondary: #3a3a48;
+
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+  --text-muted: #6b7280;
+
+  --accent: #3b82f6;
+  --accent-hover: #60a5fa;
+  --accent-light: #1e3a5f;
+
+  --node-entity: #3b82f6;
+  --node-concept: #10b981;
+  --node-source: #f59e0b;
+  --node-comparison: #8b5cf6;
+  --node-timeline: #6b7280;
+
+  --sidebar-bg: #1a1a24;
+  --sidebar-active: #2a2a35;
+
+  --scrollbar-thumb: #3a3a48;
+  --scrollbar-track: transparent;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+/* Utility classes for theme variables */
+@utility bg-primary {
+  background-color: var(--bg-primary);
+}
+@utility bg-secondary {
+  background-color: var(--bg-secondary);
+}
+@utility bg-tertiary {
+  background-color: var(--bg-tertiary);
+}
+@utility border-primary {
+  border-color: var(--border-primary);
+}
+@utility border-secondary {
+  border-color: var(--border-secondary);
+}
+@utility text-primary {
+  color: var(--text-primary);
+}
+@utility text-secondary {
+  color: var(--text-secondary);
+}
+@utility text-muted {
+  color: var(--text-muted);
+}
+@utility bg-accent {
+  background-color: var(--accent);
+}
+@utility bg-accent-light {
+  background-color: var(--accent-light);
+}
+@utility text-accent {
+  color: var(--accent);
+}
+@utility bg-sidebar {
+  background-color: var(--sidebar-bg);
+}
+@utility bg-sidebar-active {
+  background-color: var(--sidebar-active);
+}
